@@ -1,0 +1,37 @@
+{
+  "name": "@data-platform/core",
+  "version": "0.0.0",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./services/shared": "./src/infrastructure/services/shared/index.ts",
+    "./interfaces": "./src/infrastructure/interfaces/index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "amqplib": ">=0.10.0",
+    "ioredis": ">=5.0.0",
+    "mongodb": ">=6.0.0",
+    "pino": ">=9.0.0",
+    "pino-http": ">=9.0.0",
+    "pino-pretty": ">=13.0.0"
+  },
+  "devDependencies": {
+    "@types/amqplib": "^0.10.0",
+    "@types/node": "^20.11.24",
+    "@types/uuid": "^10.0.0",
+    "amqplib": "^0.10.0",
+    "ioredis": "^5.8.2",
+    "mongodb": "^6.15.0",
+    "pino": "^9.6.0",
+    "pino-http": "^10.4.0",
+    "pino-pretty": "^13.0.0",
+    "typescript": "5.5.4",
+    "uuid": "^11.0.3"
+  },
+  "dependencies": {
+    "uuid": "^11.0.3"
+  }
+}
